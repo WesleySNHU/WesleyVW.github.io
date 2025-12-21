@@ -12,6 +12,7 @@
     <p class="card-text" [innerHTML]="trip.description"></p>
     <div>
         <button (click)="editTrip(trip)" class="btn btn-info">Edit Trip</button>
+        <button class="btn btn-danger" (click)="deleteTrip(trip)">Delete</button>
     </div>
   </div>
 </div>

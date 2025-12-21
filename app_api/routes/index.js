@@ -12,6 +12,9 @@ router
 router
     .route('/trips/:tripCode')
     .get(tripsController.tripsFindByCode)
-    .put(tripsController.tripsUpdateTrip);
+    .put(tripsController.tripsUpdateTrip)
+    .patch(tripsController.tripsPatchTrip)
+    .delete(tripsController.tripsDeleteTrip);
+
 
 module.exports = router;
